@@ -10,5 +10,22 @@ export const database = {
             name: "Hyperspeed",
             power: "Super speed"
         }
+    ],
+
+    villains: [
+        {
+        id: 1,
+        name: "No Touchy",
+        power: "Disintegration"
+        },
+        {
+            id: 2,
+            name: "Sub-Zero",
+            power: "Ice Blasts"
+        }
     ]
+}
+
+export const getVillains = () => {
+    return structuredClone(database.villains);
 }
